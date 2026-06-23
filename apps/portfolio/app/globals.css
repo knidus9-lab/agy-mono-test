@@ -1,0 +1,131 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 130 20% 98%;
+    --foreground: 130 50% 10%;
+
+    --muted: 130 15% 93%;
+    --muted-foreground: 130 10% 40%;
+
+    --popover: 130 20% 98%;
+    --popover-foreground: 130 50% 10%;
+
+    --card: 130 15% 99%;
+    --card-foreground: 130 50% 10%;
+
+    --border: 130 12% 86%;
+    --input: 130 12% 86%;
+
+    --primary: 142 70% 29%;
+    --primary-foreground: 130 20% 98%;
+
+    --secondary: 110 20% 91%;
+    --secondary-foreground: 110 50% 15%;
+
+    --accent: 85 30% 89%;
+    --accent-foreground: 85 65% 15%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --ring: 142 70% 29%;
+
+    --radius: 0.75rem;
+
+    /* Theme Variable styles */
+    --aurora-1: rgba(34, 197, 94, 0.07);
+    --aurora-2: rgba(132, 204, 22, 0.05);
+    --aurora-3: rgba(234, 179, 8, 0.03);
+    --glass-bg: rgba(247, 249, 247, 0.7);
+    --glass-border: rgba(0, 0, 0, 0.06);
+    --glass-input-bg: rgba(0, 0, 0, 0.01);
+    --glass-input-focus-border: rgba(21, 128, 61, 0.5);
+    --glass-input-focus-shadow: rgba(21, 128, 61, 0.15);
+  }
+
+  .dark {
+    --background: 224 71% 4%;
+    --foreground: 213 31% 91%;
+
+    --muted: 223 47% 11%;
+    --muted-foreground: 215.4 16.3% 56.9%;
+
+    --popover: 224 71% 4%;
+    --popover-foreground: 213 31% 91%;
+
+    --card: 224 71% 4%;
+    --card-foreground: 213 31% 91%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+
+    --primary: 263.4 70% 50.4%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 222.2 47.4% 11.2%;
+    --secondary-foreground: 210 40% 98%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --ring: 263.4 70% 50.4%;
+
+    /* Theme Variable styles */
+    --aurora-1: rgba(124, 58, 237, 0.15);
+    --aurora-2: rgba(99, 102, 241, 0.12);
+    --aurora-3: rgba(236, 72, 153, 0.08);
+    --glass-bg: rgba(3, 7, 18, 0.6);
+    --glass-border: rgba(255, 255, 255, 0.08);
+    --glass-input-bg: rgba(255, 255, 255, 0.02);
+    --glass-input-focus-border: rgba(139, 92, 246, 0.5);
+    --glass-input-focus-shadow: rgba(139, 92, 246, 0.15);
+  }
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  overflow-x: hidden;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Custom premium elements */
+.aurora-glow-1 {
+  background: radial-gradient(circle, var(--aurora-1) 0%, rgba(0, 0, 0, 0) 70%);
+}
+
+.aurora-glow-2 {
+  background: radial-gradient(circle, var(--aurora-2) 0%, rgba(0, 0, 0, 0) 70%);
+}
+
+.aurora-glow-3 {
+  background: radial-gradient(circle, var(--aurora-3) 0%, rgba(0, 0, 0, 0) 75%);
+}
+
+.glass-nav {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--glass-border);
+  transition: background 0.3s ease, border-bottom 0.3s ease;
+}
+
+.glass-input {
+  background: var(--glass-input-bg);
+  border: 1px solid var(--glass-border);
+  transition: all 0.2s ease-in-out;
+}
+
+.glass-input:focus {
+  border-color: var(--glass-input-focus-border);
+  background: rgba(255, 255, 255, 0.04);
+  box-shadow: 0 0 15px var(--glass-input-focus-shadow);
+  outline: none;
+}

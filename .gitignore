@@ -1,0 +1,75 @@
+# Dependency Directories
+node_modules/
+**/node_modules/
+
+# Next.js Build Output
+.next/
+**/.next/
+out/
+**/out/
+
+# Express API / General Build Output
+dist/
+**/dist/
+build/
+**/build/
+
+# Turborepo Build Cache
+.turbo/
+**/.turbo/
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env.staging
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+
+# npm & pnpm diagnostics/logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Diagnostic reports (https://nodejs.org/api/report.html)
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Runtime data / process files
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage/Testing outputs
+coverage/
+*.lcov
+.nyc_output/
+.eslintcache
+.stylelintcache
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.history/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Typescript compilation cache
+*.tsbuildinfo
+
+# Prisma Client generated package (if placed inside db package build outputs)
+/packages/db/src/generated/

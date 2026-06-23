@@ -1,0 +1,22 @@
+{
+  "name": "@repo/db",
+  "version": "1.0.0",
+  "private": true,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "node --env-file=../../.env ./node_modules/prisma/build/index.js generate",
+    "db:generate": "node --env-file=../../.env ./node_modules/prisma/build/index.js generate",
+    "db:push": "node --env-file=../../.env ./node_modules/prisma/build/index.js db push",
+    "db:pull": "node --env-file=../../.env ./node_modules/prisma/build/index.js db pull",
+    "db:studio": "node --env-file=../../.env ./node_modules/prisma/build/index.js studio",
+    "db:migrate": "node --env-file=../../.env ./node_modules/prisma/build/index.js migrate dev"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.14.0"
+  },
+  "devDependencies": {
+    "prisma": "^5.14.0",
+    "typescript": "^5.4.5"
+  }
+}
